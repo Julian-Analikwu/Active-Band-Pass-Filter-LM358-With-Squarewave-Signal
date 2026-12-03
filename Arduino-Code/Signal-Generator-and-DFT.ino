@@ -1,3 +1,20 @@
+/*
+  Project: Active Band-Pass Filter Using LM358 with Squarewave signal
+
+  Description:
+  Generates a square-wave test signal, samples the filter's
+  input and output voltages, and uses DFT-based calculations
+  to extract their fundamental amplitudes and determine
+  the voltage gain across different test frequencies.
+
+  Hardware Connections:
+  D9  - Square-wave signal output
+  A0  - Filter input measurement
+  A5  - Filter output measurement
+
+  The test frequency can be adjusted using the
+  signalFrequency variable below.
+*/
 
 // Square-wave generator
 const int signalPin = 9;
