@@ -1,52 +1,49 @@
-# Active Band-Pass Filter Using LM358 and Arduino Square Wave signal
+# Design and Experimental Analysis of an Active Band-Pass Filter Using LM358
 
 ## Project Overview
 
-This project involves the design, construction, and experimental analysis of an active band-pass filter using the LM358 operational amplifier and an Arduino Uno microcontroller generating Square wave signals.
+This project involved the design, construction, and experimental evaluation of an active band-pass filter using LM358 operational amplifiers.
 
-The filter combines active high-pass and low-pass filter stages to allow signals within a selected frequency range to pass while attenuating frequencies outside that range.
+The filter was designed to pass signals within a frequency range centred around 5 Hz, while reducing the gain at frequencies below and above the passband.
 
-The project explores the practical behavior of active filters, including frequency response, cutoff frequencies, center frequency, bandwidth, and gain.
+The circuit consists of cascaded active high-pass and low-pass filter stages, with a buffered 2.5 V reference to support operation from a single 5 V supply.
 
-## Technologies and Components
-- LM358 Operational Amplifier
+An Arduino Uno was used to generate the test signal and acquire analogue measurements. Serial Studio was used to monitor the input and output waveforms, while DFT-based calculations were used to extract fundamental amplitudes and determine voltage gain.
+
+## Key Experimental Results
+
+| Parameter | Experimental Result |
+|---|---:|
+| Lower cutoff frequency | 1.40 Hz |
+| Upper cutoff frequency | 17.76 Hz |
+| Centre frequency | 4.95 Hz |
+| Peak voltage gain | 3.53 |
+| Bandwidth | 16.36 Hz |
+| Quality factor (Q) | 0.303 |
+
+## Repository Contents
+
+- **[Documentation](Documentation/)** – Full project report, including design calculations, construction details, methodology, results, and discussion.
+- **[Arduino-Code](Arduino-Code/)** – Arduino source code for signal generation, analogue sampling, and gain calculations.
+
+## Hardware and Software
+
+- LM358 operational amplifiers
 - Arduino Uno
-- Resistors and Capacitors
-- Breadboard and Connecting Wires
-- Arduino-based Signal Generation and Measurement
-- Discrete Fourier Transform (DFT)
+- Resistors and capacitors
+- Solderless breadboard
+- Serial Studio
+- LTspice
 
-## Design Specifications
+## Project Highlights
 
-| Parameter              |  Designed Value |
-| ---------------------- | --------------: |
-| Lower Cutoff Frequency |         1.59 Hz |
-| Upper Cutoff Frequency |         15.9 Hz |
-| Centre Frequency       |         5.03 Hz |
-| High-Pass Stage Gain   | Approximately 2 |
-| Low-Pass Stage Gain    | Approximately 2 |
+- Designed and constructed a physical active band-pass filter.
+- Implemented single-supply operation using a buffered 2.5 V reference.
+- Evaluated the frequency response experimentally.
+- Used DFT-based calculations to extract fundamental signal amplitudes.
+- Compared experimental performance with theoretical design values.
 
-## Project Objectives
-- Design and construct an active band-pass filter.
-- Investigate the individual high-pass and low-pass stages.
-- Experimentally characterize the overall frequency response.
-- Measure and analyze the filter's gain at different frequencies.
-- Compare theoretical design values with experimental results.
-- Explore fundamental frequency extraction from sampled signals using the Discrete Fourier Transform (DFT).
+## Author
 
-## Experimental Analysis
-The filter was tested across a range of frequencies to investigate its response within and outside the intended passband.
+Julian Analikwu C
 
-The experimental investigation included fundamental amplitude extraction using DFT to analyze the response to square-wave test signals.
-
-## Results
-
-Experimental measurements, frequency-response plots, circuit photographs, and detailed calculations will be documented in this repository.
-
-## Documentation
-
-The complete technical report will be added here.
-
-## Project Status
-
-Physical construction and experimental testing completed. Technical documentation and final presentation are in progress.
