@@ -43,6 +43,26 @@ An Arduino Uno was used to generate the test signal and acquire analogue measure
 - Used DFT-based calculations to extract fundamental signal amplitudes.
 - Compared experimental performance with theoretical design values.
 
+## Project Gallery
+
+### Completed Circuit
+
+![Completed Circuit](Images/FullPhysical%20Circuit_CloseUp.jpg)
+
+### Experimental Setup
+
+![Arduino Setup](Images/20261203_171340.jpg)
+![Project_Setup](Images/Circuit%20and%20SerialStudio.jpg)
+
+### Input and Output Waveforms
+
+![Arduino_IDE](Images/BandPass%20running%20on%20Arduino%20IDE.png)
+![Serial Studio Waveforms](Images/Serial%20Studio%20signal%20waveform.png)
+
+### Experimental Frequency Response
+
+![Frequency Response](Images/Physical%20Bandpass%20Graph1.png)
+
 ## Author
 
 Julian Analikwu C
